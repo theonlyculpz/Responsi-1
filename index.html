@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin - Data Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h2>Dashboard Admin</h2>
+  </header>
+
+  <section class="container">
+
+    <h3>Tambah Data Mahasiswa</h3>
+
+    <form id="formMahasiswa" class="form-box">
+
+      <input type="text" id="nim" placeholder="NIM" required>
+      <input type="text" id="nama" placeholder="Nama" required>
+      <input type="text" id="jk" placeholder="Jenis Kelamin" required>
+      <input type="text" id="ttl" placeholder="Tempat, Tanggal Lahir" required>
+      <input type="text" id="agama" placeholder="Agama" required>
+      <input type="text" id="alamat" placeholder="Alamat" required>
+      <input type="text" id="prodi" placeholder="Prodi" required>
+      <input type="text" id="fakultas" placeholder="Fakultas" required>
+
+      <button type="submit" class="btn">Tambah</button>
+    </form>
+
+    <hr>
+
+    <input type="text" id="search" placeholder="Cari data..." class="search-box">
+
+    <h3>Daftar Mahasiswa</h3>
+
+    <table id="tableMahasiswa">
+      <thead>
+        <tr>
+          <th>NIM</th>
+          <th>Nama</th>
+          <th>Jenis Kelamin</th>
+          <th>TTL</th>
+          <th>Agama</th>
+          <th>Alamat</th>
+          <th>Prodi</th>
+          <th>Fakultas</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+  </section>
+
+  <div id="modalEdit" class="modal">
+    <div class="modal-content">
+      <h3>Edit Data Mahasiswa</h3>
+
+      <input type="text" id="editNim">
+      <input type="text" id="editNama">
+      <input type="text" id="editJK">
+      <input type="text" id="editTTL">
+      <input type="text" id="editAgama">
+      <input type="text" id="editAlamat">
+      <input type="text" id="editProdi">
+      <input type="text" id="editFakultas">
+
+      <button id="saveEdit" class="btn">Simpan</button>
+      <button id="closeModal" class="btn-cancel">Batal</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
